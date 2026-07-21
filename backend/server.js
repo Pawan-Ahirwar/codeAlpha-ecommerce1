@@ -1,6 +1,6 @@
 const express = require('express');
 const mongoose = require('mongoose');
-const cors = require('cors');
+const cors = require('cors')
 require('dotenv').config();
 
 const cookieParser = require('cookie-parser');
@@ -11,13 +11,13 @@ const orderRoute = require('./src/routes/orderRoutes.js')
 const app = express();
 
 
-app.use(express.json({
+app.use(express.json());
+app.use(cors({
     origin: 'https://marvelous-manatee-1092c8.netlify.app/', 
     credentials: true, 
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization']
 }));
-app.use(cors());
 app.use(cookieParser());
 
 
