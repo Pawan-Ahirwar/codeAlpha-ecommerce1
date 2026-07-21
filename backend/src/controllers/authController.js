@@ -35,6 +35,7 @@ exports.registerUser = async (req, res) => {
 // Login user
 exports.loginUser = async (req, res) => {
     try {
+        console.log(req.body)
         const { email, password } = req.body;
 
         // Check user email
