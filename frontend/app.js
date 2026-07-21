@@ -6,7 +6,7 @@ function updateCartCount() {
     if (cartBtn) cartBtn.innerText = `Cart (${cart.length})`;
 }
 
-const API_URL = 'http://127.0.0.1:5000/api/products/all';
+const API_URL = 'https://codeaplpha-backend.onrender.com/api/products/all';
 const productsContainer = document.getElementById('products-container');
 
 async function loadProducts() {
@@ -96,7 +96,7 @@ if (authForm) {
     authForm.onsubmit = async (e) => {
         e.preventDefault(); 
         
-        const url = isLoginMode ? 'http://127.0.0.1:5000/api/auth/login' : 'http://127.0.0.1:5000/api/auth/register';
+        const url = isLoginMode ? 'https://codeaplpha-backend.onrender.com/api/auth/login' : 'https://codeaplpha-backend.onrender.com/api/auth/register';
         const bodyData = isLoginMode 
             ? { email: emailInput.value, password: passwordInput.value }
             : { name: nameInput.value, email: emailInput.value, password: passwordInput.value };

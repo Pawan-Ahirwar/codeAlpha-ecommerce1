@@ -58,7 +58,7 @@ checkoutBtn.onclick = async () => {
     }));
 
     try {
-        const response = await fetch('http://127.0.0.1:5000/api/orders/create', {
+        const response = await fetch('https://codeaplpha-backend.onrender.com/api/orders/create', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     credentials: 'include',
