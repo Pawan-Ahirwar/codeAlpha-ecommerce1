@@ -1,0 +1,10 @@
+# Environment variables (Sabse zaroori - isme database passwords aur secret keys hoti hain)
+.env
+
+# Node modules (Yeh bahut bada folder hota hai, ise GitHub par upload nahi karte, render khud install kar leta hai)
+node_modules/
+
+# Logs aur temporary files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
