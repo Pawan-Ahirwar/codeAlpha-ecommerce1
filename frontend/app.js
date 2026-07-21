@@ -11,7 +11,7 @@ const productsContainer = document.getElementById('products-container');
 
 async function loadProducts() {
     try {
-        const response = await fetch(`${API_URL}/api/products/all`);
+        const response = await fetch(`${API_URL}`);
         const products = await response.json();
         
         if (productsContainer) productsContainer.innerHTML = '';
