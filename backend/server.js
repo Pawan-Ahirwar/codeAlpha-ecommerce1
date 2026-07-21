@@ -11,13 +11,12 @@ const orderRoute = require('./src/routes/orderRoutes.js')
 const app = express();
 
 
-const corsOptions = {
+app.use(express.json({
     origin: 'https://marvelous-manatee-1092c8.netlify.app/', 
     credentials: true, 
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization']
-};
-app.use(express.json(corsOptions));
+}));
 app.use(cors());
 app.use(cookieParser());
 
